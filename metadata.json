@@ -1,0 +1,6 @@
+{
+  "name": "Mini Agent Orchestrator",
+  "description": "An event-driven order processing agent orchestrator that uses Gemini to plan and execute tasks with mock tools, state tracking, and failure safety.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
